@@ -5,14 +5,11 @@
 
 An all-in-one, AI-powered data analytics and autonomous data science platform built with **Python**, **Streamlit**, **Plotly**, and **Groq LLMs** that turns raw CSV and Excel spreadsheets into clean insights, interactive visualizations, voice-driven charts, and verified executive reports.
 
-[![Live Demo](https://img.shields.io/badge/🚀_Launch_Live_App-Streamlit_Cloud-FF4B4B?style=for-the-badge)](YOUR_STREAMLIT_APP_URL)
-[![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://python.org)
-[![Streamlit](https://img.shields.io/badge/Streamlit-App-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://streamlit.io)
-[![Groq](https://img.shields.io/badge/Groq-LLM_&_Whisper-F55036?style=for-the-badge)](https://groq.com)
+[![Live Demo](https://img.shields.io/badge/🚀_Launch_Live_App-Streamlit_Cloud-FF4B4B?style=for-the-badge)](https://datapilot-ai-studio.streamlit.app/)
 
 ---
 
-### 🌐 **[Click Here to Try DataPilot AI Live](YOUR_STREAMLIT_APP_URL)**
+### 🌐 **[Click Here to Try DataPilot AI Live](https://datapilot-ai-studio.streamlit.app/)**
 
 *(Note: Application source code is maintained in a private repository. This public repository serves as the official documentation, feature breakdown, and live website portal for DataPilot AI.)*
 
